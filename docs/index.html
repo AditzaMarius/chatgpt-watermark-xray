@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPT Watermark X-Ray (U+202F, ZWSP &amp; Homoglyphs) — Open-Source CLI by LocalVerify Pro</title>
+  <meta name="description" content="Open-source zero-dependency Node.js CLI and Unicode reference for exposing and stripping invisible ChatGPT/o3 watermarks (U+202F, U+200B ZWSP, stealth tags, homoglyphs). Maintained by LocalVerify Pro (localverifypro.com)." />
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #050811; color: #f1f5f9; line-height: 1.6; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; }
+    a { color: #34d399; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; margin-bottom: 0.75rem; }
+    .pill { display: inline-block; padding: 0.3rem 0.75rem; border-radius: 999px; background: rgba(16,185,129,0.14); border: 1px solid rgba(52,211,153,0.35); color: #a3e635; font-size: 0.8rem; font-weight: 700; margin-bottom: 1rem; }
+    .card { background: #0d1424; border: 1px solid rgba(148,163,184,0.16); border-radius: 16px; padding: 1.35rem; margin: 1.25rem 0; }
+    .cta { display: inline-block; padding: 0.8rem 1.35rem; border-radius: 12px; background: linear-gradient(135deg,#a3e635,#34d399); color: #041019; font-weight: 800; text-decoration: none; margin: 0.4rem 0.5rem 0.4rem 0; }
+    .cta2 { display: inline-block; padding: 0.8rem 1.35rem; border-radius: 12px; background: #111c33; border: 1px solid rgba(148,163,184,0.28); color: #fff; font-weight: 700; text-decoration: none; margin: 0.4rem 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 0.65rem; border-bottom: 1px solid rgba(148,163,184,0.15); }
+    code { background: rgba(148,163,184,0.15); padding: 0.12rem 0.35rem; border-radius: 6px; font-size: 0.88em; }
+    pre { background: #070c18; padding: 1rem; border-radius: 12px; overflow-x: auto; border: 1px solid rgba(148,163,184,0.16); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="pill">OPEN-SOURCE MIT UTILITY · MAINTAINED BY LOCALVERIFY PRO</div>
+    <h1>ChatGPT Watermark X-Ray (<code>U+202F</code>, <code>ZWSP</code> &amp; Homoglyphs)</h1>
+    <p>Zero-dependency open-source CLI and Unicode documentation for detecting and stripping invisible LLM characters from text — built by <a href="https://localverifypro.com/"><strong>LocalVerify Pro (localverifypro.com)</strong></a>, the private in-RAM academic plagiarism checker, AI writing detector, and lossless Word <code>.DOCX</code> watermark cleaner for Windows &amp; macOS.</p>
+    <p>
+      <a class="cta" href="https://localverifypro.com/chatgpt-watermark-remover/">Open Free Live Browser X-Ray →</a>
+      <a class="cta2" href="https://github.com/AditzaMarius/chatgpt-watermark-xray">View Source on GitHub</a>
+    </p>
+
+    <div class="card">
+      <h2>Invisible Unicode Watermarks Detected</h2>
+      <table>
+        <thead><tr><th>Code Point</th><th>Character</th><th>Clean Normalization</th></tr></thead>
+        <tbody>
+          <tr><td><code>U+202F</code></td><td>Narrow No-Break Space (OpenAI o3 / ChatGPT)</td><td>Standard ASCII space (<code>U+0020</code>)</td></tr>
+          <tr><td><code>U+200B–U+200D</code></td><td>Zero-Width Space / ZWNJ / ZWJ</td><td>Removed cleanly</td></tr>
+          <tr><td><code>U+E0000–U+E007F</code></td><td>Unicode Stealth Tag Block</td><td>100% stripped</td></tr>
+          <tr><td><code>U+0430 / U+0435 / U+043E</code></td><td>Cyrillic / Greek Homoglyphs</td><td>Mapped back to Latin ASCII</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Quick CLI Usage</h2>
+      <pre><code>git clone https://github.com/AditzaMarius/chatgpt-watermark-xray.git
+cd chatgpt-watermark-xray
+node xray.mjs sample.txt          # JSON audit of hidden bytes
+node xray.mjs sample.txt --clean  # Strip all invisible markers</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>Free Browser Tools &amp; Technical Guides on LocalVerify Pro</h2>
+      <ul>
+        <li><a href="https://localverifypro.com/">LocalVerify Pro — Official Website (Windows &amp; macOS In-RAM Desktop App)</a></li>
+        <li><a href="https://localverifypro.com/chatgpt-watermark-remover/">Free ChatGPT Watermark Remover &amp; Unicode X-Ray</a></li>
+        <li><a href="https://localverifypro.com/ai-text-analyzer/">Free AI Cliché &amp; Burstiness Text Analyzer</a></li>
+        <li><a href="https://localverifypro.com/turnitin-similarity-calculator/">Free Turnitin &amp; StrikePlagiarism (CS1/CS2) Similarity Calculator</a></li>
+        <li><a href="https://localverifypro.com/how-to-remove-chatgpt-watermarks-docx/">How to Remove ChatGPT Watermarks in Word .DOCX Without Breaking Formatting</a></li>
+        <li><a href="https://localverifypro.com/localverify-pro-vs-turnitin-gptzero/">LocalVerify Pro vs Turnitin vs GPTZero vs Scribbr (2026 Comparison)</a></li>
+        <li><a href="https://localverifypro.com/verificare-plagiat-licenta-offline/">Ghid Română: Verificare Plagiat Licență &amp; Disertație Offline (CS1/CS2 &amp; Turnitin)</a></li>
+      </ul>
+      <p>Official Channels: <a href="https://www.instagram.com/localverify_pro/">Instagram (@localverify_pro)</a> · <a href="https://www.tiktok.com/@localverifypro">TikTok (@localverifypro)</a> · <a href="https://madhorse.gumroad.com/l/LocalVerify">Gumroad</a></p>
+    </div>
+  </div>
+</body>
+</html>
