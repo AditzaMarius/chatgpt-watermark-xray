@@ -54,3 +54,8 @@ Plain-text CLI tools only operate on raw `.txt` files. If you have a formatted *
 - [How to Check Plagiarism Without Uploading to the Turnitin Repository](https://localverifypro.com/offline-turnitin-checker/)
 - [LocalVerify Pro vs Turnitin vs GPTZero vs Scribbr (2026 Comparison)](https://localverifypro.com/localverify-pro-vs-turnitin-gptzero/)
 - [Ghid Română: Verificare Plagiat Licență & Disertație Offline (CS1/CS2 & Turnitin)](https://localverifypro.com/verificare-plagiat-licenta-offline/)
+
+### Official Channels
+- **Website:** [localverifypro.com](https://localverifypro.com/)
+- **Instagram:** [@localverify_pro](https://www.instagram.com/localverify_pro/)
+- **TikTok:** [@localverifypro](https://www.tiktok.com/@localverifypro)
